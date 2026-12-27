@@ -1,5 +1,5 @@
 /*
-2 2 29 2 * jd_proxy_check.js
+cron: 2 2 29 2 *
  */
 
 const $ = new Env('代理检测');
